@@ -367,7 +367,7 @@ PHP 8.6 images ship without extensions that have no release supporting PHP 8.6 y
 | dom              |           |           |           |           |           |
 | [ds]             | -         | 2.0.0     | 2.0.0     | 2.0.0     | 2.0.0     |
 | exif             |           |           |           |           |           |
-| [event]          | 3.2.0     | 3.2.0     | 3.2.0     | 3.2.0     | 3.2.0     |
+| [event]          | 4.0.2     | 4.0.2     | 4.0.2     | 4.0.2     | 4.0.2     |
 | fileinfo         |           |           |           |           |           |
 | filter           |           |           |           |           |           |
 | ftp              |           |           |           |           |           |
@@ -448,7 +448,7 @@ Legend:
 | Tool                                | all PHP versions |
 |-------------------------------------|------------------|
 | [Composer](https://getcomposer.org) | latest           |
-| [PIE](https://github.com/php/pie)   | 1.5.5            |
+| [PIE](https://github.com/php/pie)   | 1.6.1            |
 
 ## Xdebug
 
