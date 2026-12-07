@@ -7,6 +7,12 @@
 # are in undici 6.29.1. Upstream: npm/cli#10163.
 # Review by 2026-11-05, or when npm publishes corrected bundles.
 # Removal tracking: https://github.com/wodby/php/issues/250
+#
+# npm 12.2.3 and 11.21.3 bundle tar 7.5.22, affected by the advisories below.
+# Most are fixed only in tar 8, which npm has not adopted yet; replacing the
+# bundled tar with tar 8 breaks npm. Upstream: npm/cli#10404.
+# Review by 2026-12-21, or when npm publishes a release with a fixed tar.
+# Removal tracking: https://github.com/wodby/php/issues/282
 ignore:
   - vulnerability: CVE-2026-109869
     include-aliases: true
@@ -32,3 +38,163 @@ ignore:
       version: "6.29.0"
       type: npm
       location: /usr/lib/node_modules/npm/node_modules/undici/package.json
+  - vulnerability: CVE-2026-140229
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140230
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140231
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140234
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140235
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140236
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140238
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140239
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140240
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140241
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140242
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140244
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140245
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140246
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140247
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140248
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140249
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140250
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140251
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140252
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json

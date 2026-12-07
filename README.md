@@ -367,7 +367,7 @@ PHP 8.6 images ship without extensions that have no release supporting PHP 8.6 y
 | dom              |           |           |           |           |           |
 | [ds]             | -         | 2.0.0     | 2.0.0     | 2.0.0     | 2.0.0     |
 | exif             |           |           |           |           |           |
-| [event]          | 3.2.0     | 3.2.0     | 3.2.0     | 3.2.0     | 3.2.0     |
+| [event]          | 4.0.2     | 4.0.2     | 4.0.2     | 4.0.2     | 4.0.2     |
 | fileinfo         |           |           |           |           |           |
 | filter           |           |           |           |           |           |
 | ftp              |           |           |           |           |           |
@@ -385,7 +385,7 @@ PHP 8.6 images ship without extensions that have no release supporting PHP 8.6 y
 | libxml           |           |           |           |           |           |
 | mbstring         |           |           |           |           |           |
 | [memcached]      | -         | 3.4.0     | 3.4.0     | 3.4.0     | 3.4.0     |
-| [mongodb]        | 2.5.8     | 2.5.8     | 2.5.8     | 2.5.8     | 2.5.8     |
+| [mongodb]        | 2.5.10    | 2.5.10    | 2.5.10    | 2.5.10    | 2.5.10    |
 | mysqli           |           |           |           |           |           |
 | mysqlnd          |           |           |           |           |           |
 | [newrelic]       | -         | latest    | latest    | latest    | latest    |
@@ -448,7 +448,7 @@ Legend:
 | Tool                                | all PHP versions |
 |-------------------------------------|------------------|
 | [Composer](https://getcomposer.org) | latest           |
-| [PIE](https://github.com/php/pie)   | 1.5.5            |
+| [PIE](https://github.com/php/pie)   | 1.6.1            |
 
 ## Xdebug
 
