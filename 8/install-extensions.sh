@@ -157,9 +157,9 @@ if [[ "${php_minor}" != 8.2 && "${php_minor}" != 8.3 ]]; then
     PHP_OPENSSL=yes source_for imap imap-1.0.3 0c2c0b1f94f299004be996b85a424e3d11ff65ac0a3c980db3213289a4a3faaf . \
         --with-kerberos --with-imap-ssl
 fi
-# The PIE package downloads its source from Bitbucket; the PECL archive avoids
-# that dependency. Match PECL's configure defaults, especially sockets and TLS.
-source_for event event-3.2.0 fb3d4e3c9fdc79125274f2b46461492923edec6b489ed7077973f7e65f41dc1c . \
+# Build the PECL release archive with PECL's configure defaults, especially
+# sockets and TLS; tests/extensions.php checks the resulting build features.
+source_for event event-4.0.2 7677258f5dc324752b310cd7c3c5f64baf36b49a89708247bfe0a3d3218b0069 . \
     --enable-event-sockets --with-event-libevent-dir=/usr --with-event-extra=yes \
     --with-event-openssl --with-openssl-dir=yes
 source_for oauth oauth-2.0.10 1fd5e074dacf5149603493c454b476d69850bec0a71d7ea69a36a00db728a0fb .
