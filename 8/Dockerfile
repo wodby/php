@@ -174,6 +174,18 @@ RUN --mount=type=secret,id=composer_auth set -xe; \
         yaml-dev \
         zlib-dev; \
     \
+    # Alpine 3.25 ships fortify-headers 3.0.2, where vsprintf/sprintf use \
+    # __bos(__s, 2) (minimum object size across branches) instead of __bos(__s, 0) \
+    # (maximum object size, as in glibc and earlier fortify-headers; introduced \
+    # by jvoisin/fortify-headers#88). Under GCC's default _FORTIFY_SOURCE=2, \
+    # conditionally sized buffers such as Xdebug's xdebug_nanotime_to_chars() \
+    # evaluate to the smaller branch and trap at runtime (SIGILL on amd64, \
+    # SIGTRAP on arm64). Restore __bos(__s, 0) for build-time fortification; \
+    # fortify-headers is purged with .wodby-php-build-deps. \
+    if grep -q 'size_t __b = __bos(__s, 2);' /usr/include/fortify/stdio.h; then \
+        sed -i '/size_t __b = __bos(__s, 2);/,/if (__b) {/ { s/size_t __b = __bos(__s, 2);/size_t __b = __bos(__s, 0);/; s/if (__b) {/if (__b != (size_t)-1) {/; }' /usr/include/fortify/stdio.h; \
+    fi; \
+    \
     update-ca-certificates; \
     \
     # Microsoft ODBC driver for SQL Server \

@@ -8,6 +8,22 @@
 # Review by 2026-12-21, or when npm publishes a release with a fixed tar.
 # Removal tracking: https://github.com/wodby/php/issues/282
 ignore:
+  - vulnerability: CVE-2026-140118
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
+  - vulnerability: CVE-2026-140119
+    include-aliases: true
+    reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
+    package:
+      name: tar
+      version: "7.5.22"
+      type: npm
+      location: /usr/lib/node_modules/npm/node_modules/tar/package.json
   - vulnerability: CVE-2026-140229
     include-aliases: true
     reason: "npm bundles tar 7.5.22; awaiting npm's move to tar 8. Review by 2026-12-21: https://github.com/wodby/php/issues/282"
