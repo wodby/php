@@ -176,7 +176,7 @@ release_for oauth https://github.com/php/pecl-web_services-oauth/archive/refs/ta
 # The PIE tag leaves @PACKAGE_VERSION@ in Imagick's headers; the release archive
 # contains PECL's version substitution and preserves phpversion('imagick').
 source_for imagick imagick-3.8.1 3a3587c0a524c17d0dad9673a160b90cd776e836838474e173b549ed864352ee . --with-imagick=autodetect
-source_for protobuf protobuf-5.36.2 f0a17c67de29df0fb0e5215a381df9b155125e1ace6252dd617bf16b4194dd5b .
+source_for protobuf protobuf-5.37.0 e22f2710dd60bbdf0083d19ce7e377e22ed0bb6f720a2f688e4e94ab2cfed032 .
 source_for smbclient smbclient-1.1.2 1e6a744563aac700815e571ad98b1135a84e840d44e6ac67997494c780a9cde7 .
 source_for uploadprogress uploadprogress-2.0.2 2c63ce727340121044365f0fd83babd60dfa785fa5979fae2520b25dad814226 .
 source_for xhprof xhprof-2.3.10 251aee99c2726ebc6126e1ff0bb2db6e2d5fd22056aa335e84db9f1055d59d95 extension

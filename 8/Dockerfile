@@ -33,7 +33,7 @@ ENV PATH="${PATH}:/home/wodby/.composer/vendor/bin:${APP_ROOT}/vendor/bin:${APP_
 ARG TARGETPLATFORM
 ARG TARGETARCH
 
-COPY --from=ghcr.io/php/pie:1.6.1-bin@sha256:2ca18ec63249ff2d8b9936afeea88ab2e9225041980c16b7ad99ce0fccb014a6 /pie /usr/local/bin/pie
+COPY --from=ghcr.io/php/pie:1.6.3-bin@sha256:47b2ba8f1a889b861be6341a6ed9616486b179bdc9a0f2fce48e458d93ade749 /pie /usr/local/bin/pie
 COPY install-extensions.sh pie-install.sh /tmp/
 
 # Upgrade inherited packages even when their existing versions satisfy dependencies.
