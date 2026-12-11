@@ -3,7 +3,7 @@
 // Check versions and optional build features, not just the presence of modules.
 $versions = [
     'apcu' => '5.1.28',
-    'amqp' => '2.2.0',
+    'amqp' => '2.3.0',
     'ast' => '1.1.4',
     'ds' => '2.0.0',
     'event' => '4.0.2',

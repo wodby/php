@@ -9,7 +9,7 @@ php_minor=$(php -r 'echo PHP_MAJOR_VERSION, ".", PHP_MINOR_VERSION;')
 # version ship without them until upstream catches up: https://github.com/wodby/php/issues/274
 # Keep this in step with the Dockerfile (New Relic, SPX) and tests/php_modules.
 declare -A unavailable=(
-    [8.6]="amqp apcu ds grpc igbinary imagick imap memcached pcov protobuf rdkafka redis smbclient uploadprogress xdebug yaml"
+    [8.6]="apcu ds grpc igbinary imagick imap memcached pcov protobuf rdkafka redis smbclient uploadprogress xdebug yaml"
 )
 
 # Succeed when module $1 has a release for this PHP version.
@@ -126,7 +126,7 @@ release_for() {
 }
 
 pie_for apcu apcu/apcu:5.1.28
-pie_for amqp php-amqp/php-amqp:2.2.0
+pie_for amqp php-amqp/php-amqp:2.3.0
 pie_for ast nikic/php-ast:1.1.4
 pie_for ds php-ds/ext-ds:2.0.0
 pie_for grpc grpc/grpc-php-ext
