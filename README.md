@@ -448,7 +448,7 @@ Legend:
 | Tool                                | all PHP versions |
 |-------------------------------------|------------------|
 | [Composer](https://getcomposer.org) | latest           |
-| [PIE](https://github.com/php/pie)   | 1.6.3            |
+| [PIE](https://github.com/php/pie)   | 1.6.4            |
 
 ## Xdebug
 
