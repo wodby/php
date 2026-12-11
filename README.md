@@ -403,7 +403,7 @@ PHP 8.6 images ship without extensions that have no release supporting PHP 8.6 y
 | pgsql            |           |           |           |           |           |
 | Phar             |           |           |           |           |           |
 | posix            |           |           |           |           |           |
-| [protobuf]       | -         | 5.36.2    | 5.36.2    | 5.36.2    | 5.36.2    |
+| [protobuf]       | -         | 5.37.0    | 5.37.0    | 5.37.0    | 5.37.0    |
 | [rdkafka]        | -         | 6.0.5     | 6.0.5     | 6.0.5     | 6.0.5     |
 | readline         |           |           |           |           |           |
 | [redis]          | -         | 6.3.0     | 6.3.0     | 6.3.0     | 6.3.0     |
@@ -448,7 +448,7 @@ Legend:
 | Tool                                | all PHP versions |
 |-------------------------------------|------------------|
 | [Composer](https://getcomposer.org) | latest           |
-| [PIE](https://github.com/php/pie)   | 1.6.1            |
+| [PIE](https://github.com/php/pie)   | 1.6.4            |
 
 ## Xdebug
 
