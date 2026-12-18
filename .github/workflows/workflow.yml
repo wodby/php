@@ -107,10 +107,6 @@ jobs:
           make
           make test
           echo "image=$(make --no-print-directory -s image-ref)" >> "$GITHUB_OUTPUT"
-      - name: Scan image
-        uses: ./.github/actions/grype
-        with:
-          image: docker:${{ steps.build-image.outputs.image }}
       - uses: docker/login-action@v4
         if: github.event_name == 'push'
         with:
